@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# ChromaDB (rebuilt by running scripts/ingest.py)
+data/chroma_db/
+
+# Downloaded HTML filings (large, rebuilt by ingest)
+data/filings/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
