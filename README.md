@@ -86,6 +86,10 @@ Dashboard (app.py — Streamlit)
   │     query_rewriter → retriever → answerable_check
   │       → answer_generator → self_verifier
   └── Evaluation: correctness / citation / hallucination report
+
+Metrics API (go-metrics-api/ — Go)
+  scripts/export_metrics.py  →  data/metrics_export.json  →  Go service
+  Low-latency REST layer over the same computed metrics (see go-metrics-api/README.md)
 ```
 
 **Why two data channels?**  
